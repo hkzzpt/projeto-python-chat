@@ -1,7 +1,8 @@
+import os
 import socket
 import threading
 
-PORTA = 5050
+os.system("cls")
 
 def receber(ficheiro):
     for linha in ficheiro:
