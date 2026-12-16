@@ -1,7 +1,10 @@
+import os
 import socket
 import threading
 
 from protecao import tem_dados_pessoais
+
+os.system("cls")
 
 PORTA = 5050
 
